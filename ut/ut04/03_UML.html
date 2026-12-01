@@ -1670,7 +1670,7 @@
 
 
 <h1 id="lenguaje-uml">Lenguaje UML<a class="headerlink" href="#lenguaje-uml" title="Permanent link">¶</a></h1>
-<p>El <strong>Lenguaje Unificado de Modelado (UML)</strong> es un lenguaje gráfico utilizado para visualizar, especificar, construir y documentar sistemas software. Surgió en 1996 tras unificar diferentes metodologías orientadas a objetos desarrolladas en los años 80. Su versión estable más reciente es <strong>UML 2.5.1 (2015)</strong>.</p>
+<p>El <strong>Lenguaje Unificado de Modelado (UML)</strong> es un lenguaje gráfico utilizado para visualizar, especificar, construir y documentar sistemas software. Surgió en los años noventa al unificar métodos de modelado orientado a objetos como Booch, OMT y OOSE. OMG adoptó UML 1.1 en 1997. La especificación <a href="https://www.omg.org/spec/UML/2.5.1">UML 2.5.1</a> se publicó en diciembre de 2017.</p>
 <p>UML permite representar un sistema desde múltiples puntos de vista mediante diferentes tipos de diagramas. No todos los usuarios necesitan la misma visión del sistema, por lo que UML ofrece distintos niveles de abstracción y detalle.</p>
 <h2 id="principios-basicos-del-modelado-uml">Principios básicos del modelado UML<a class="headerlink" href="#principios-basicos-del-modelado-uml" title="Permanent link">¶</a></h2>
 <ul>
@@ -1680,7 +1680,7 @@
 <li>Ningún modelo único es suficiente: todo sistema complejo necesita varias vistas.</li>
 </ul>
 <h2 id="elementos-uml">Elementos UML<a class="headerlink" href="#elementos-uml" title="Permanent link">¶</a></h2>
-<p>UML contiene <strong>cuatro grandes tipos de elementos</strong>:</p>
+<p>Para introducir la notación, podemos agrupar los elementos de UML en <strong>cuatro categorías didácticas</strong>:</p>
 <ol>
 <li><strong>Estructurales (estáticos)</strong></li>
 <li><strong>De comportamiento (dinámicos)</strong></li>
@@ -1691,33 +1691,30 @@
 <p>Son los elementos que representan la parte estática del sistema.</p>
 <h4 id="clase"><strong>Clase</strong><a class="headerlink" href="#clase" title="Permanent link">¶</a></h4>
 <p>Representa un conjunto de objetos con atributos y métodos comunes.
-Se dibuja como un rectángulo con: nombre, atributos y operaciones.</p>
+Se dibuja como un rectángulo con compartimentos para el nombre, los atributos y las operaciones. Los dos últimos compartimentos pueden omitirse si el nivel de detalle del diagrama lo permite.</p>
 <h4 id="interfaz"><strong>Interfaz</strong><a class="headerlink" href="#interfaz" title="Permanent link">¶</a></h4>
-<p>Conjunto de operaciones expuestas externamente sin mostrar la implementación.
-Rectángulo con la palabra <em>«Interface»</em>.</p>
+<p>Define un contrato que pueden implementar una o varias clases o componentes. Puede dibujarse como un rectángulo con la palabra clave <em>«interface»</em>. Una interfaz provista también puede representarse con un pequeño círculo unido al elemento que la ofrece.</p>
 <h4 id="colaboracion"><strong>Colaboración</strong><a class="headerlink" href="#colaboracion" title="Permanent link">¶</a></h4>
 <p>Conjunto de roles y elementos que cooperan para lograr un comportamiento.
 Se dibuja como una elipse de borde discontinuo.</p>
 <h4 id="caso-de-uso"><strong>Caso de uso</strong><a class="headerlink" href="#caso-de-uso" title="Permanent link">¶</a></h4>
-<p>Describe un comportamiento del sistema desde el punto de vista del usuario.
+<p>Describe un comportamiento del sistema que produce un resultado observable y de valor para un actor. Un actor representa un rol externo y puede corresponder a una persona o a otro sistema.
 Se dibuja como una elipse.</p>
 <h4 id="clase-activa"><strong>Clase activa</strong><a class="headerlink" href="#clase-activa" title="Permanent link">¶</a></h4>
-<p>Clase cuyos objetos tienen hilos de ejecución propios.
+<p>Clase cuyas instancias pueden iniciar y controlar su propio flujo de ejecución.
 Se representa como una clase con doble borde lateral.</p>
 <h4 id="componente"><strong>Componente</strong><a class="headerlink" href="#componente" title="Permanent link">¶</a></h4>
 <p>Parte modular del sistema que oculta su implementación detrás de interfaces.
-Se dibuja como una clase con un icono especial en la esquina superior.</p>
+Se representa con un rectángulo identificado mediante la palabra clave <em>«component»</em> o el icono de componente.</p>
 <h4 id="artefacto"><strong>Artefacto</strong><a class="headerlink" href="#artefacto" title="Permanent link">¶</a></h4>
-<p>Elemento físico del sistema: binarios, scripts, código fuente…
+<p>Unidad concreta de información utilizada o producida durante el desarrollo o el despliegue, como un archivo JAR, un script o un fichero de código fuente.
 Se dibuja como un rectángulo con la leyenda <em>«artifact»</em>.</p>
 <h4 id="nodo"><strong>Nodo</strong><a class="headerlink" href="#nodo" title="Permanent link">¶</a></h4>
-<p>Elemento físico de ejecución (servidores, dispositivos…).
-Se dibuja como un cubo.</p>
+<p>Recurso computacional donde pueden desplegarse artefactos, como un servidor físico o un entorno de ejecución. Se dibuja como una caja tridimensional.</p>
 <h3 id="elementos-de-comportamiento">Elementos de comportamiento<a class="headerlink" href="#elementos-de-comportamiento" title="Permanent link">¶</a></h3>
 <p>Representan la parte dinámica del sistema: acciones, cambios de estado, comunicación.</p>
 <h4 id="interaccion"><strong>Interacción</strong><a class="headerlink" href="#interaccion" title="Permanent link">¶</a></h4>
-<p>Mensajes entre objetos para lograr un propósito concreto.
-Se representan con flechas indicando los métodos invocados.</p>
+<p>Intercambio de mensajes entre participantes para lograr un propósito concreto. Los mensajes pueden representar llamadas a operaciones, señales o respuestas.</p>
 <h4 id="maquina-de-estados"><strong>Máquina de estados</strong><a class="headerlink" href="#maquina-de-estados" title="Permanent link">¶</a></h4>
 <p>Describe los estados de un objeto, sus transiciones y eventos asociados.
 Estados → rectángulos redondeados.</p>
@@ -1727,44 +1724,186 @@ Acciones → rectángulos redondeados.</p>
 <h3 id="elementos-de-agrupacion">Elementos de agrupación<a class="headerlink" href="#elementos-de-agrupacion" title="Permanent link">¶</a></h3>
 <h4 id="paquete"><strong>Paquete</strong><a class="headerlink" href="#paquete" title="Permanent link">¶</a></h4>
 <p>Organiza el modelo en bloques lógicos.
-Representa carpetas conceptuales en tiempo de desarrollo.</p>
+Se representa como una carpeta con pestaña y agrupa elementos relacionados del modelo.</p>
 <p>Un paquete puede contener: clases, interfaces, componentes, otros paquetes…</p>
 <h3 id="elementos-de-anotacion">Elementos de anotación<a class="headerlink" href="#elementos-de-anotacion" title="Permanent link">¶</a></h3>
 <h4 id="nota"><strong>Nota</strong><a class="headerlink" href="#nota" title="Permanent link">¶</a></h4>
 <p>Elemento explicativo que aclara partes del modelo.
 Rectángulo con esquina doblada.</p>
 <h2 id="tipos-de-diagramas-uml">Tipos de diagramas UML<a class="headerlink" href="#tipos-de-diagramas-uml" title="Permanent link">¶</a></h2>
-<p>UML incluye <strong>14 diagramas</strong>, agrupados en dos familias: <strong>estructurales</strong> y <strong>de comportamiento</strong>.</p>
+<p>La clasificación habitual distingue <strong>14 tipos de diagramas UML</strong>. Hay siete estructurales y siete de comportamiento. Cuatro de estos últimos son diagramas de interacción.</p>
+<p>Todos los ejemplos parten de la <strong>biblioteca del centro</strong>. En los diagramas de clases, secuencia y estados, Mermaid ofrece una sintaxis específica. Los demás esquemas usan recursos gráficos equivalentes para mostrar las relaciones y conceptos de cada tipo. Cuando la representación difiere de la notación UML, la explicación indica cómo leerla.</p>
+<details class="info">
+<summary>Visualización en Material for MkDocs</summary>
+<p>Los esquemas están definidos dentro de este fichero. Para renderizarlos, integra estas entradas en el bloque <code>markdown_extensions</code> de <code>mkdocs.yml</code>. Si ya tienes configurado <code>pymdownx.superfences</code>, añade la entrada <code>mermaid</code> a sus <code>custom_fences</code>.</p>
+<div class="language-yaml highlight"><pre><span></span><code><span id="__span-0-1"><span class="linenos" data-linenos="1 "></span><span class="nt">markdown_extensions</span><span class="p">:</span>
+</span><span id="__span-0-2"><span class="linenos" data-linenos="2 "></span><span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">admonition</span>
+</span><span id="__span-0-3"><span class="linenos" data-linenos="3 "></span><span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">pymdownx.details</span>
+</span><span id="__span-0-4"><span class="linenos" data-linenos="4 "></span><span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">pymdownx.superfences</span><span class="p">:</span>
+</span><span id="__span-0-5"><span class="linenos" data-linenos="5 "></span><span class="w">      </span><span class="nt">custom_fences</span><span class="p">:</span>
+</span><span id="__span-0-6"><span class="linenos" data-linenos="6 "></span><span class="w">        </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">mermaid</span>
+</span><span id="__span-0-7"><span class="linenos" data-linenos="7 "></span><span class="w">          </span><span class="nt">class</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">mermaid</span>
+</span><span id="__span-0-8"><span class="linenos" data-linenos="8 "></span><span class="w">          </span><span class="nt">format</span><span class="p">:</span><span class="w"> </span><span class="kt">!!python/name:pymdownx.superfences.fence_code_format</span>
+</span></code></pre></div>
+<p><a href="https://squidfunk.github.io/mkdocs-material/reference/diagrams/">Configuración oficial de diagramas en Material for MkDocs</a></p>
+</details>
 <h3 id="diagramas-estructurales">Diagramas estructurales<a class="headerlink" href="#diagramas-estructurales" title="Permanent link">¶</a></h3>
-<h4 id="diagrama-de-clases">Diagrama de clases**<a class="headerlink" href="#diagrama-de-clases" title="Permanent link">¶</a></h4>
-<p>El más común. Muestra clases, atributos, métodos y relaciones.</p>
-<h4 id="diagrama-de-objetos">Diagrama de objetos**<a class="headerlink" href="#diagrama-de-objetos" title="Permanent link">¶</a></h4>
-<p>Instantánea en tiempo real de objetos (instancias).</p>
-<h4 id="diagrama-de-componentes">Diagrama de componentes**<a class="headerlink" href="#diagrama-de-componentes" title="Permanent link">¶</a></h4>
-<p>Muestra módulos de software y sus interfaces.</p>
-<h4 id="diagrama-de-despliegue">Diagrama de despliegue**<a class="headerlink" href="#diagrama-de-despliegue" title="Permanent link">¶</a></h4>
-<p>Relaciona nodos físicos con artefactos que residen en ellos.</p>
-<h4 id="diagrama-de-paquetes">Diagrama de paquetes**<a class="headerlink" href="#diagrama-de-paquetes" title="Permanent link">¶</a></h4>
-<p>Organiza el sistema en paquetes y muestra dependencias.</p>
-<h4 id="diagrama-de-perfiles">Diagrama de perfiles**<a class="headerlink" href="#diagrama-de-perfiles" title="Permanent link">¶</a></h4>
-<p>Extiende UML para plataformas específicas (Java, .NET…).</p>
-<h4 id="diagrama-de-estructura-compuesta">Diagrama de estructura compuesta**<a class="headerlink" href="#diagrama-de-estructura-compuesta" title="Permanent link">¶</a></h4>
-<p>Muestra la estructura interna de un componente.</p>
+<h4 id="diagrama-de-clases">Diagrama de clases<a class="headerlink" href="#diagrama-de-clases" title="Permanent link">¶</a></h4>
+<p>El más común. Muestra clases, atributos, operaciones y relaciones.</p>
+<pre class="mermaid"><code>classDiagram
+    class Socio {
+        -String nombre
+        +consultarPrestamos()
+    }
+    class Prestamo {
+        -LocalDate fechaLimite
+        +registrarDevolucion()
+    }
+    class Ejemplar {
+        -String codigo
+        +estaDisponible() boolean
+    }
+
+    Socio "1" -- "0..*" Prestamo : realiza
+    Prestamo "0..*" -- "1" Ejemplar : registra</code></pre>
+<p>Cada préstamo corresponde a un socio y a un ejemplar. Un mismo ejemplar puede aparecer en varios préstamos a lo largo del tiempo. La regla de que solo puede tener un préstamo activo a la vez se comprueba por separado.</p>
+<h4 id="diagrama-de-objetos">Diagrama de objetos<a class="headerlink" href="#diagrama-de-objetos" title="Permanent link">¶</a></h4>
+<p>Muestra una instantánea de instancias concretas, los valores de sus atributos y sus enlaces en un momento determinado. En UML, el encabezado <code>nombre : Clase</code> de cada instancia se muestra subrayado.</p>
+<pre class="mermaid"><code>flowchart TD
+    S["ana : Socio · nombre = Ana"]
+    P["p42 : Prestamo · fechaLimite = 2026-12-15"]
+    E["ej7 : Ejemplar · codigo = B-007"]
+    P --- S
+    P --- E</code></pre>
+<p>La clase <code>Prestamo</code> define la estructura general. En la instantánea, <code>p42</code> representa un préstamo específico.</p>
+<h4 id="diagrama-de-componentes">Diagrama de componentes<a class="headerlink" href="#diagrama-de-componentes" title="Permanent link">¶</a></h4>
+<p>Muestra módulos de software, sus interfaces y dependencias.</p>
+<pre class="mermaid"><code>flowchart LR
+    W["«component» Portal web"]
+    I["«interface» API de préstamos"]
+    S["«component» Servicio de préstamos"]
+    W -. requiere .-&gt; I
+    S --&gt;|provee| I</code></pre>
+<p>El portal usa la interfaz que implementa el servicio. En notación UML pueden usarse un semicírculo para la interfaz requerida y un círculo para la provista.</p>
+<h4 id="diagrama-de-despliegue">Diagrama de despliegue<a class="headerlink" href="#diagrama-de-despliegue" title="Permanent link">¶</a></h4>
+<p>Relaciona nodos, entornos de ejecución y artefactos desplegados.</p>
+<pre class="mermaid"><code>flowchart TD
+    subgraph D["«device» Servidor del centro"]
+        subgraph J["«executionEnvironment» JVM"]
+            A["«artifact» biblioteca.jar"]
+        end
+    end
+    C["«device» Equipo de recepción"] ---|HTTPS| D</code></pre>
+<p>El archivo <code>biblioteca.jar</code> se ejecuta en la JVM del servidor. El equipo de recepción se comunica con el servidor mediante HTTPS.</p>
+<h4 id="diagrama-de-paquetes">Diagrama de paquetes<a class="headerlink" href="#diagrama-de-paquetes" title="Permanent link">¶</a></h4>
+<p>Organiza el sistema en paquetes y muestra sus dependencias. La flecha discontinua apunta al paquete del que se depende.</p>
+<pre class="mermaid"><code>flowchart LR
+    W["«package» biblioteca.web"]
+    S["«package» biblioteca.servicio"]
+    M["«package» biblioteca.dominio"]
+    W -.-&gt; S
+    S -.-&gt; M</code></pre>
+<p>El paquete web usa servicios, y el paquete de servicios utiliza clases del dominio como <code>Prestamo</code>.</p>
+<h4 id="diagrama-de-perfiles">Diagrama de perfiles<a class="headerlink" href="#diagrama-de-perfiles" title="Permanent link">¶</a></h4>
+<p>Muestra cómo un perfil adapta UML a un dominio mediante <strong>estereotipos</strong> y propiedades adicionales. Un estereotipo se aplica a elementos de una metaclase existente. En UML formal, la extensión se dibuja con una línea continua y un triángulo relleno que apunta a la metaclase.</p>
+<pre class="mermaid"><code>flowchart LR
+    subgraph P["«profile» Persistencia"]
+        E["«stereotype» Entidad · tabla : String"]
+    end
+    C["«metaclass» Class"]
+    E --&gt;|extiende| C</code></pre>
+<p>Al aplicar <code>«Entidad»</code> a la clase <code>Prestamo</code>, se puede indicar <code>tabla = prestamos</code> en el modelo.</p>
+<h4 id="diagrama-de-estructura-compuesta">Diagrama de estructura compuesta<a class="headerlink" href="#diagrama-de-estructura-compuesta" title="Permanent link">¶</a></h4>
+<p>Muestra el interior de un clasificador, como una clase o un componente. Puede incluir sus <strong>partes</strong>, sus <strong>puertos</strong> y los <strong>conectores</strong> que los enlazan.</p>
+<pre class="mermaid"><code>flowchart LR
+    P["Puerto de entrada"]
+    subgraph S["ServicioPrestamos"]
+        V["validador : Validador"]
+        R["repositorio : Repositorio"]
+        V --- R
+    end
+    P --- V</code></pre>
+<p>El puerto se conecta con la parte <code>validador</code>. En UML formal, se dibuja como un cuadrado pequeño sobre el borde del elemento que lo contiene.</p>
 <h3 id="diagramas-de-comportamiento">Diagramas de comportamiento<a class="headerlink" href="#diagramas-de-comportamiento" title="Permanent link">¶</a></h3>
-<h4 id="diagramas-de-casos-de-uso"><strong>Diagramas de casos de uso</strong><a class="headerlink" href="#diagramas-de-casos-de-uso" title="Permanent link">¶</a></h4>
-<p>Relación entre usuarios (actores) y funcionalidades del sistema.</p>
-<h4 id="diagramas-de-actividades">Diagramas de actividades**<a class="headerlink" href="#diagramas-de-actividades" title="Permanent link">¶</a></h4>
-<p>Flujo de acciones paso a paso.</p>
-<h4 id="diagramas-de-estados">Diagramas de estados**<a class="headerlink" href="#diagramas-de-estados" title="Permanent link">¶</a></h4>
-<p>Estados de un objeto y sus transiciones.</p>
-<h4 id="diagramas-de-interaccion">Diagramas de interacción**<a class="headerlink" href="#diagramas-de-interaccion" title="Permanent link">¶</a></h4>
-<p>Conjunto de diagramas que muestran mensajes entre objetos:</p>
-<ul>
-<li><strong>Secuencia</strong> → orden cronológico de mensajes.</li>
-<li><strong>Colaboración</strong> → misma información, pero centrada en relaciones.</li>
-<li><strong>Tiempo</strong> → comportamiento según el paso del tiempo.</li>
-<li><strong>Interacción global</strong> → vista global del flujo de control.</li>
-</ul>
+<h4 id="diagramas-de-casos-de-uso">Diagramas de casos de uso<a class="headerlink" href="#diagramas-de-casos-de-uso" title="Permanent link">¶</a></h4>
+<p>Relacionan actores con los objetivos que pueden alcanzar utilizando el sistema. Las elipses se colocan dentro del límite del sistema y los actores se sitúan fuera.</p>
+<pre class="mermaid"><code>flowchart LR
+    A["Actor: Socio"]
+    B["Actor: Personal de biblioteca"]
+    subgraph S["Sistema de biblioteca"]
+        C([Consultar catálogo])
+        P([Registrar préstamo])
+        D([Registrar devolución])
+    end
+    A --- C
+    B --- P
+    B --- D</code></pre>
+<p>Este esquema muestra quién participa en cada funcionalidad. El orden de los pasos se detalla en el diagrama de actividades.</p>
+<h4 id="diagramas-de-actividades">Diagramas de actividades<a class="headerlink" href="#diagramas-de-actividades" title="Permanent link">¶</a></h4>
+<p>Representan el flujo de acciones de un proceso, con decisiones y ramas condicionadas. En UML, el rombo representa la decisión y las condiciones de salida se escriben entre corchetes.</p>
+<pre class="mermaid"><code>flowchart TD
+    I((Inicio)) --&gt; A(Identificar socio y ejemplar)
+    A --&gt; B{¿Ejemplar disponible?}
+    B --&gt;|Sí| C(Registrar préstamo)
+    B --&gt;|No| D(Informar de que está prestado)
+    C --&gt; F((Fin))
+    D --&gt; F</code></pre>
+<p>Se evalúa la disponibilidad antes de registrar el préstamo. Las etiquetas «Sí» y «No» corresponden a las condiciones de cada rama. En UML formal, el inicio es un círculo relleno y el final de actividad, un círculo relleno rodeado por otro círculo.</p>
+<h4 id="diagramas-de-estados">Diagramas de estados<a class="headerlink" href="#diagramas-de-estados" title="Permanent link">¶</a></h4>
+<p>Muestran los estados de una entidad y los eventos que provocan cambios de estado.</p>
+<pre class="mermaid"><code>stateDiagram-v2
+    [*] --&gt; Disponible
+    Disponible --&gt; Prestado : registrar préstamo
+    Prestado --&gt; Disponible : registrar devolución
+    Disponible --&gt; Retirado : dar de baja
+    Retirado --&gt; [*]</code></pre>
+<p>El objeto observado es un ejemplar. El evento «registrar devolución» lo devuelve al estado <code>Disponible</code>.</p>
+<h4 id="diagramas-de-interaccion">Diagramas de interacción<a class="headerlink" href="#diagramas-de-interaccion" title="Permanent link">¶</a></h4>
+<p>Muestran cómo cooperan varios participantes mediante mensajes. Se clasifican en diagramas de <strong>secuencia</strong>, <strong>comunicación</strong>, <strong>tiempos</strong> y <strong>vista general de la interacción</strong>.</p>
+<h5 id="secuencia">Secuencia<a class="headerlink" href="#secuencia" title="Permanent link">¶</a></h5>
+<p>Destaca el orden de los mensajes entre las líneas de vida. Se lee de arriba abajo.</p>
+<pre class="mermaid"><code>sequenceDiagram
+    actor B as Bibliotecario
+    participant P as Pantalla
+    participant S as Servicio de préstamos
+    participant R as Repositorio
+
+    B-&gt;&gt;P: Confirmar préstamo
+    P-&gt;&gt;S: registrarPrestamo(socio, ejemplar)
+    S-&gt;&gt;R: consultarDisponibilidad(ejemplar)
+    R--&gt;&gt;S: Disponible
+    S-&gt;&gt;R: guardarPrestamo()
+    S--&gt;&gt;P: Préstamo registrado</code></pre>
+<h5 id="comunicacion">Comunicación<a class="headerlink" href="#comunicacion" title="Permanent link">¶</a></h5>
+<p>Se centra en los enlaces entre participantes. Los números indican el orden de los mensajes. En UML 2, este tipo se denomina <strong>diagrama de comunicación</strong>. En UML 1 se conocía como <strong>diagrama de colaboración</strong>.</p>
+<pre class="mermaid"><code>flowchart LR
+    P["pantalla : Pantalla"]
+    S["servicio : ServicioPrestamos"]
+    R["repositorio : Repositorio"]
+    P --&gt;|1. registrarPrestamo| S
+    S --&gt;|1.1 consultarDisponibilidad| R
+    S --&gt;|1.2 guardarPrestamo| R</code></pre>
+<p>Los mensajes 1.1 y 1.2 se envían durante la ejecución de la operación iniciada con el mensaje 1.</p>
+<h5 id="tiempos">Tiempos<a class="headerlink" href="#tiempos" title="Permanent link">¶</a></h5>
+<p>Destaca cuándo se produce un cambio de estado y cuánto dura cada estado. En UML, el tiempo avanza en el eje horizontal. Este esquema representa una reserva no recogida en un plazo de 48 horas.</p>
+<pre class="mermaid"><code>timeline
+    title Caducidad de una reserva
+    0 h : Se crea la reserva
+        : Estado activa
+    24 h : Sigue activa
+    48 h : Vence el plazo
+         : Estado caducada</code></pre>
+<p>Los datos permiten deducir que la reserva permanece activa durante las primeras 48 horas. La línea de tiempo de Mermaid marca hitos y la distancia visual entre ellos puede variar.</p>
+<h5 id="vista-general-de-la-interaccion">Vista general de la interacción<a class="headerlink" href="#vista-general-de-la-interaccion" title="Permanent link">¶</a></h5>
+<p>Combina el flujo de actividades con referencias a interacciones detalladas, como las que se describen en diagramas de secuencia.</p>
+<pre class="mermaid"><code>flowchart TD
+    I((Inicio)) --&gt; A["ref · Comprobar disponibilidad"]
+    A --&gt; D{¿Disponible?}
+    D --&gt;|Sí| P["ref · Registrar préstamo"]
+    D --&gt;|No| R["ref · Ofrecer reserva"]
+    P --&gt; F((Fin))
+    R --&gt; F</code></pre>
+<p>Cada bloque <code>ref</code> remite a una interacción con sus propios participantes y mensajes. La vista general muestra cuándo se ejecuta cada una.</p>
 <div class="admonition note">
 <p class="admonition-title">Independencia</p>
 <p>UML es independiente de la metodología usada (ágil, cascada, espiral…) y permite documentar sistemas de forma clara, visual y estandarizada.</p>
