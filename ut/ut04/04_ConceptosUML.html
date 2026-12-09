@@ -1914,29 +1914,25 @@ Todos los objetos de la clase poseen los mismos atributos, pero <strong>con valo
 <div class="tabbed-set tabbed-alternate" data-tabs="1:2"><input checked="checked" id="__tabbed_1_1" name="__tabbed_1" type="radio"><input id="__tabbed_1_2" name="__tabbed_1" type="radio"><div class="tabbed-labels"><label for="__tabbed_1_1">Clase Libro</label><label for="__tabbed_1_2">Clase Cuenta</label></div>
 <div class="tabbed-content">
 <div class="tabbed-block">
-<div class="language-text highlight"><pre><span></span><code><span id="__span-4-1"><span class="linenos" data-linenos=" 1 "></span>classDiagram
-</span><span id="__span-4-2"><span class="linenos" data-linenos=" 2 "></span>    class Libro {
-</span><span id="__span-4-3"><span class="linenos" data-linenos=" 3 "></span>        -int codigo
-</span><span id="__span-4-4"><span class="linenos" data-linenos=" 4 "></span>        -String ISBN
-</span><span id="__span-4-5"><span class="linenos" data-linenos=" 5 "></span>        -String titulo
-</span><span id="__span-4-6"><span class="linenos" data-linenos=" 6 "></span>        -String editorial
-</span><span id="__span-4-7"><span class="linenos" data-linenos=" 7 "></span>        -boolean prestado
-</span><span id="__span-4-8"><span class="linenos" data-linenos=" 8 "></span>
-</span><span id="__span-4-9"><span class="linenos" data-linenos=" 9 "></span>        +boolean prestar()
-</span><span id="__span-4-10"><span class="linenos" data-linenos="10 "></span>        +boolean devolver()
-</span><span id="__span-4-11"><span class="linenos" data-linenos="11 "></span>    }
-</span></code></pre></div>
+<pre class="mermaid"><code>classDiagram
+    class Libro {
+        -int codigo
+        -String ISBN
+        -String titulo
+        -String editorial
+        -boolean prestado
+        +prestar() boolean
+        +devolver() boolean
+    }</code></pre>
 </div>
 <div class="tabbed-block">
-<div class="language-text highlight"><pre><span></span><code><span id="__span-5-1"><span class="linenos" data-linenos="1 "></span>classDiagram
-</span><span id="__span-5-2"><span class="linenos" data-linenos="2 "></span>    class Cuenta {
-</span><span id="__span-5-3"><span class="linenos" data-linenos="3 "></span>        -String numero
-</span><span id="__span-5-4"><span class="linenos" data-linenos="4 "></span>        -float saldo
-</span><span id="__span-5-5"><span class="linenos" data-linenos="5 "></span>
-</span><span id="__span-5-6"><span class="linenos" data-linenos="6 "></span>        +ingresarDinero(importe: float)
-</span><span id="__span-5-7"><span class="linenos" data-linenos="7 "></span>        +extraerDinero(importe: float)
-</span><span id="__span-5-8"><span class="linenos" data-linenos="8 "></span>    }
-</span></code></pre></div>
+<pre class="mermaid"><code>classDiagram
+    class Cuenta {
+        -String numero
+        -float saldo
+        +ingresarDinero(float importe)
+        +extraerDinero(float importe)
+    }</code></pre>
 </div>
 </div>
 </div>
