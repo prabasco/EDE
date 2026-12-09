@@ -1524,6 +1524,45 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#ejemplos-de-agregacion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ejemplos de agregación
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Ejemplos de agregación">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#cuadro-y-sus-componentes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Cuadro y sus componentes
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#plato-e-ingredientes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Plato e ingredientes
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#composicion" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1664,132 +1703,125 @@
 <h1 id="relaciones-entre-clases-en-uml">Relaciones entre clases en UML<a class="headerlink" href="#relaciones-entre-clases-en-uml" title="Permanent link">¶</a></h1>
 <h2 id="agregacion">Agregación<a class="headerlink" href="#agregacion" title="Permanent link">¶</a></h2>
 <p>La <strong>agregación</strong> representa una relación “todo–parte” débil entre objetos. El compuesto existe sin necesidad de que existan todas sus partes, pero las partes sí dependen del todo para tener sentido dentro del modelo.</p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-0-1"><span class="linenos" data-linenos="1 "></span>classDiagram
-</span><span id="__span-0-2"><span class="linenos" data-linenos="2 "></span>    class Cuadro
-</span><span id="__span-0-3"><span class="linenos" data-linenos="3 "></span>    class Marco
-</span><span id="__span-0-4"><span class="linenos" data-linenos="4 "></span>    class Cristal
-</span><span id="__span-0-5"><span class="linenos" data-linenos="5 "></span>    class Lamina
-</span><span id="__span-0-6"><span class="linenos" data-linenos="6 "></span>
-</span><span id="__span-0-7"><span class="linenos" data-linenos="7 "></span>    Cuadro "1" o-- "1" Marco
-</span><span id="__span-0-8"><span class="linenos" data-linenos="8 "></span>    Cuadro "1" o-- "1" Cristal
-</span><span id="__span-0-9"><span class="linenos" data-linenos="9 "></span>    Cuadro "1" o-- "1" Lamina
-</span></code></pre></div>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-1-1"><span class="linenos" data-linenos="1 "></span>classDiagram
-</span><span id="__span-1-2"><span class="linenos" data-linenos="2 "></span>    class Plato
-</span><span id="__span-1-3"><span class="linenos" data-linenos="3 "></span>    class Ingrediente
-</span><span id="__span-1-4"><span class="linenos" data-linenos="4 "></span>
-</span><span id="__span-1-5"><span class="linenos" data-linenos="5 "></span>    Plato "1" o-- "1..*" Ingrediente : seElaboraCon
-</span></code></pre></div>
+<h2 id="ejemplos-de-agregacion">Ejemplos de agregación<a class="headerlink" href="#ejemplos-de-agregacion" title="Permanent link">¶</a></h2>
+<h3 id="cuadro-y-sus-componentes">Cuadro y sus componentes<a class="headerlink" href="#cuadro-y-sus-componentes" title="Permanent link">¶</a></h3>
+<pre class="mermaid"><code>classDiagram
+    class Cuadro
+    class Marco
+    class Cristal
+    class Lamina
+
+    Cuadro "1" o-- "1" Marco
+    Cuadro "1" o-- "1" Cristal
+    Cuadro "1" o-- "1" Lamina</code></pre>
+<h3 id="plato-e-ingredientes">Plato e ingredientes<a class="headerlink" href="#plato-e-ingredientes" title="Permanent link">¶</a></h3>
+<pre class="mermaid"><code>classDiagram
+    class Plato
+    class Ingrediente
+
+    Plato "1" o-- "1..*" Ingrediente : seElaboraCon</code></pre>
 <h2 id="composicion">Composición<a class="headerlink" href="#composicion" title="Permanent link">¶</a></h2>
 <p>La <strong>composición</strong> es una forma fuerte de agregación. Las partes no pueden existir sin el todo y solo pertenecen a un compuesto.</p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-2-1"><span class="linenos" data-linenos="1 "></span>classDiagram
-</span><span id="__span-2-2"><span class="linenos" data-linenos="2 "></span>    class PlanDeEstudios
-</span><span id="__span-2-3"><span class="linenos" data-linenos="3 "></span>    class Asignatura
-</span><span id="__span-2-4"><span class="linenos" data-linenos="4 "></span>
-</span><span id="__span-2-5"><span class="linenos" data-linenos="5 "></span>    PlanDeEstudios "1" *-- "1..*" Asignatura
-</span></code></pre></div>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-3-1"><span class="linenos" data-linenos="1 "></span>classDiagram
-</span><span id="__span-3-2"><span class="linenos" data-linenos="2 "></span>    class Ventana
-</span><span id="__span-3-3"><span class="linenos" data-linenos="3 "></span>    class Panel
-</span><span id="__span-3-4"><span class="linenos" data-linenos="4 "></span>    class Cabecera
-</span><span id="__span-3-5"><span class="linenos" data-linenos="5 "></span>    class BarraDesplazamiento
-</span><span id="__span-3-6"><span class="linenos" data-linenos="6 "></span>
-</span><span id="__span-3-7"><span class="linenos" data-linenos="7 "></span>    Ventana "1" *-- "1" Panel
-</span><span id="__span-3-8"><span class="linenos" data-linenos="8 "></span>    Ventana "1" *-- "0..1" Cabecera
-</span><span id="__span-3-9"><span class="linenos" data-linenos="9 "></span>    Ventana "1" *-- "2" BarraDesplazamiento
-</span></code></pre></div>
+<pre class="mermaid"><code>classDiagram
+    class PlanDeEstudios
+    class Asignatura
+
+    PlanDeEstudios "1" *-- "1..*" Asignatura</code></pre>
+<pre class="mermaid"><code>classDiagram
+    class Ventana
+    class Panel
+    class Cabecera
+    class BarraDesplazamiento
+
+    Ventana "1" *-- "1" Panel
+    Ventana "1" *-- "0..1" Cabecera
+    Ventana "1" *-- "2" BarraDesplazamiento</code></pre>
 <h2 id="generalizacion-y-especializacion">Generalización y Especialización<a class="headerlink" href="#generalizacion-y-especializacion" title="Permanent link">¶</a></h2>
 <p>Representa jerarquías donde una superclase contiene atributos/métodos comunes y las subclases amplían su comportamiento.</p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-4-1"><span class="linenos" data-linenos=" 1 "></span>classDiagram
-</span><span id="__span-4-2"><span class="linenos" data-linenos=" 2 "></span>    class Cuenta {
-</span><span id="__span-4-3"><span class="linenos" data-linenos=" 3 "></span>        -numeroCuenta
-</span><span id="__span-4-4"><span class="linenos" data-linenos=" 4 "></span>        -saldo
-</span><span id="__span-4-5"><span class="linenos" data-linenos=" 5 "></span>    }
-</span><span id="__span-4-6"><span class="linenos" data-linenos=" 6 "></span>    class CuentaCorriente {
-</span><span id="__span-4-7"><span class="linenos" data-linenos=" 7 "></span>        -saldoMedio
-</span><span id="__span-4-8"><span class="linenos" data-linenos=" 8 "></span>    }
-</span><span id="__span-4-9"><span class="linenos" data-linenos=" 9 "></span>    class CuentaDeAhorro {
-</span><span id="__span-4-10"><span class="linenos" data-linenos="10 "></span>        -tipoInteres
-</span><span id="__span-4-11"><span class="linenos" data-linenos="11 "></span>    }
-</span><span id="__span-4-12"><span class="linenos" data-linenos="12 "></span>
-</span><span id="__span-4-13"><span class="linenos" data-linenos="13 "></span>    Cuenta &lt;|-- CuentaCorriente
-</span><span id="__span-4-14"><span class="linenos" data-linenos="14 "></span>    Cuenta &lt;|-- CuentaDeAhorro
-</span></code></pre></div>
+<pre class="mermaid"><code>classDiagram
+    class Cuenta {
+        -numeroCuenta
+        -saldo
+    }
+    class CuentaCorriente {
+        -saldoMedio
+    }
+    class CuentaDeAhorro {
+        -tipoInteres
+    }
+
+    Cuenta &lt;|-- CuentaCorriente
+    Cuenta &lt;|-- CuentaDeAhorro</code></pre>
 <h2 id="asociacion">Asociación<a class="headerlink" href="#asociacion" title="Permanent link">¶</a></h2>
 <p>Representa relaciones genéricas entre clases.</p>
 <h3 id="asociacion-reflexiva">Asociación reflexiva<a class="headerlink" href="#asociacion-reflexiva" title="Permanent link">¶</a></h3>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-5-1"><span class="linenos" data-linenos="1 "></span>classDiagram
-</span><span id="__span-5-2"><span class="linenos" data-linenos="2 "></span>    class Empleado {
-</span><span id="__span-5-3"><span class="linenos" data-linenos="3 "></span>        nombre
-</span><span id="__span-5-4"><span class="linenos" data-linenos="4 "></span>    }
-</span><span id="__span-5-5"><span class="linenos" data-linenos="5 "></span>
-</span><span id="__span-5-6"><span class="linenos" data-linenos="6 "></span>    Empleado "0..*" --&gt; "0..1" Empleado : jefe
-</span></code></pre></div>
+<pre class="mermaid"><code>classDiagram
+    class Empleado {
+        nombre
+    }
+
+    Empleado "0..*" --&gt; "0..1" Empleado : jefe</code></pre>
 <h3 id="asociacion-binaria">Asociación binaria<a class="headerlink" href="#asociacion-binaria" title="Permanent link">¶</a></h3>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-6-1"><span class="linenos" data-linenos="1 "></span>classDiagram
-</span><span id="__span-6-2"><span class="linenos" data-linenos="2 "></span>    class Cliente
-</span><span id="__span-6-3"><span class="linenos" data-linenos="3 "></span>    class Pedido
-</span><span id="__span-6-4"><span class="linenos" data-linenos="4 "></span>
-</span><span id="__span-6-5"><span class="linenos" data-linenos="5 "></span>    Cliente "1" --&gt; "1..*" Pedido
-</span></code></pre></div>
+<pre class="mermaid"><code>classDiagram
+    class Cliente
+    class Pedido
+
+    Cliente "1" --&gt; "1..*" Pedido</code></pre>
 <h3 id="asociacion-ternaria-con-clase-asociativa">Asociación ternaria con clase asociativa<a class="headerlink" href="#asociacion-ternaria-con-clase-asociativa" title="Permanent link">¶</a></h3>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-7-1"><span class="linenos" data-linenos=" 1 "></span>classDiagram
-</span><span id="__span-7-2"><span class="linenos" data-linenos=" 2 "></span>    class Atleta
-</span><span id="__span-7-3"><span class="linenos" data-linenos=" 3 "></span>    class Prueba
-</span><span id="__span-7-4"><span class="linenos" data-linenos=" 4 "></span>    class Fecha
-</span><span id="__span-7-5"><span class="linenos" data-linenos=" 5 "></span>    class Participacion {
-</span><span id="__span-7-6"><span class="linenos" data-linenos=" 6 "></span>        resultado : String
-</span><span id="__span-7-7"><span class="linenos" data-linenos=" 7 "></span>    }
-</span><span id="__span-7-8"><span class="linenos" data-linenos=" 8 "></span>
-</span><span id="__span-7-9"><span class="linenos" data-linenos=" 9 "></span>    Atleta "0..*" -- "0..*" Prueba
-</span><span id="__span-7-10"><span class="linenos" data-linenos="10 "></span>    Prueba "0..*" -- "0..*" Fecha
-</span><span id="__span-7-11"><span class="linenos" data-linenos="11 "></span>    Atleta "0..*" -- "0..*" Fecha
-</span><span id="__span-7-12"><span class="linenos" data-linenos="12 "></span>    Participacion .. Atleta
-</span><span id="__span-7-13"><span class="linenos" data-linenos="13 "></span>    Participacion .. Prueba
-</span><span id="__span-7-14"><span class="linenos" data-linenos="14 "></span>    Participacion .. Fecha
-</span></code></pre></div>
+<pre class="mermaid"><code>classDiagram
+    class Atleta
+    class Prueba
+    class Fecha
+    class Participacion {
+        resultado : String
+    }
+
+    Atleta "0..*" -- "0..*" Prueba
+    Prueba "0..*" -- "0..*" Fecha
+    Atleta "0..*" -- "0..*" Fecha
+    Participacion .. Atleta
+    Participacion .. Prueba
+    Participacion .. Fecha</code></pre>
 <h2 id="clase-asociativa">Clase Asociativa<a class="headerlink" href="#clase-asociativa" title="Permanent link">¶</a></h2>
 <p>Usada cuando la relación necesita almacenar datos adicionales.</p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-8-1"><span class="linenos" data-linenos=" 1 "></span>classDiagram
-</span><span id="__span-8-2"><span class="linenos" data-linenos=" 2 "></span>    class Pedido {
-</span><span id="__span-8-3"><span class="linenos" data-linenos=" 3 "></span>        referencia
-</span><span id="__span-8-4"><span class="linenos" data-linenos=" 4 "></span>        fecha
-</span><span id="__span-8-5"><span class="linenos" data-linenos=" 5 "></span>    }
-</span><span id="__span-8-6"><span class="linenos" data-linenos=" 6 "></span>    class Articulo {
-</span><span id="__span-8-7"><span class="linenos" data-linenos=" 7 "></span>        codigo
-</span><span id="__span-8-8"><span class="linenos" data-linenos=" 8 "></span>        descripcion
-</span><span id="__span-8-9"><span class="linenos" data-linenos=" 9 "></span>        pvp
-</span><span id="__span-8-10"><span class="linenos" data-linenos="10 "></span>    }
-</span><span id="__span-8-11"><span class="linenos" data-linenos="11 "></span>    class LineaPedido {
-</span><span id="__span-8-12"><span class="linenos" data-linenos="12 "></span>        cantidad
-</span><span id="__span-8-13"><span class="linenos" data-linenos="13 "></span>    }
-</span><span id="__span-8-14"><span class="linenos" data-linenos="14 "></span>
-</span><span id="__span-8-15"><span class="linenos" data-linenos="15 "></span>    Pedido "1" --&gt; "0..*" LineaPedido
-</span><span id="__span-8-16"><span class="linenos" data-linenos="16 "></span>    Articulo "1" --&gt; "0..*" LineaPedido
-</span></code></pre></div>
+<pre class="mermaid"><code>classDiagram
+    class Pedido {
+        referencia
+        fecha
+    }
+    class Articulo {
+        codigo
+        descripcion
+        pvp
+    }
+    class LineaPedido {
+        cantidad
+    }
+
+    Pedido "1" --&gt; "0..*" LineaPedido
+    Articulo "1" --&gt; "0..*" LineaPedido</code></pre>
 <h2 id="realizacion-interfaces">Realización (Interfaces)<a class="headerlink" href="#realizacion-interfaces" title="Permanent link">¶</a></h2>
 <p>Indica que una clase implementa una interfaz.
 Se usa en lenguajes como Java para simular herencia múltiple.</p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-9-1"><span class="linenos" data-linenos=" 1 "></span>classDiagram
-</span><span id="__span-9-2"><span class="linenos" data-linenos=" 2 "></span>    class Comparar {
-</span><span id="__span-9-3"><span class="linenos" data-linenos=" 3 "></span>        &lt;&lt;interface&gt;&gt;
-</span><span id="__span-9-4"><span class="linenos" data-linenos=" 4 "></span>        esMayorQue()
-</span><span id="__span-9-5"><span class="linenos" data-linenos=" 5 "></span>    }
-</span><span id="__span-9-6"><span class="linenos" data-linenos=" 6 "></span>
-</span><span id="__span-9-7"><span class="linenos" data-linenos=" 7 "></span>    class Figura
-</span><span id="__span-9-8"><span class="linenos" data-linenos=" 8 "></span>    class Rectangulo
-</span><span id="__span-9-9"><span class="linenos" data-linenos=" 9 "></span>    class Triangulo
-</span><span id="__span-9-10"><span class="linenos" data-linenos="10 "></span>    class Circulo
-</span><span id="__span-9-11"><span class="linenos" data-linenos="11 "></span>
-</span><span id="__span-9-12"><span class="linenos" data-linenos="12 "></span>    class Fraccion
-</span><span id="__span-9-13"><span class="linenos" data-linenos="13 "></span>
-</span><span id="__span-9-14"><span class="linenos" data-linenos="14 "></span>    Comparar &lt;|.. Figura
-</span><span id="__span-9-15"><span class="linenos" data-linenos="15 "></span>    Comparar &lt;|.. Fraccion
-</span><span id="__span-9-16"><span class="linenos" data-linenos="16 "></span>
-</span><span id="__span-9-17"><span class="linenos" data-linenos="17 "></span>    Figura &lt;|-- Rectangulo
-</span><span id="__span-9-18"><span class="linenos" data-linenos="18 "></span>    Figura &lt;|-- Triangulo
-</span><span id="__span-9-19"><span class="linenos" data-linenos="19 "></span>    Figura &lt;|-- Circulo
-</span></code></pre></div>
+<pre class="mermaid"><code>classDiagram
+    class Comparar {
+        &lt;&lt;interface&gt;&gt;
+        esMayorQue()
+    }
+
+    class Figura
+    class Rectangulo
+    class Triangulo
+    class Circulo
+
+    class Fraccion
+
+    Comparar &lt;|.. Figura
+    Comparar &lt;|.. Fraccion
+
+    Figura &lt;|-- Rectangulo
+    Figura &lt;|-- Triangulo
+    Figura &lt;|-- Circulo</code></pre>
 <h2 id="actividades">Actividades<a class="headerlink" href="#actividades" title="Permanent link">¶</a></h2>
 <ul>
 <li><strong><abbr title="Actividades de clase.">AC</abbr> 411</strong> (<abbr title="Realiza operaciones de entrada y salida de información, utilizando procedimientos específicos del lenguaje y librerías de clases.">RA5</abbr> / / <abbr title="Escala de valores.">IC1</abbr> / 3p). Escribe una clase con el nombre Calculadora. La clase debe tener dos campos o atributos (variable miembro) con los nombres primerNumero y segundoNumero, ambos de tipo double. Codifica los siguientes métodos:</li>
@@ -1821,8 +1853,10 @@ Se usa en lenguajes como Java para simular herencia múltiple.</p>
 </ol>
 <p>Test, código para probar la clase Calculadora. Escribe este código en una clase Main, dentro del método main.Comprueba que realiza correctamente todas las operaciones.</p>
 <p>Ayuda. En total debes tener 8 métodos en la clase Calculadora. Los métodos NO deben ser public static, solo public.</p>
-<p>Genera un método main donde pruebes todos los métodos. Recuerda que siempre que se puedan pedir datos por teclado, se han de pedir
-- <strong><abbr title="Actividades de clase.">AC</abbr> 412</strong> (<abbr title="Realiza operaciones de entrada y salida de información, utilizando procedimientos específicos del lenguaje y librerías de clases.">RA5</abbr> / / <abbr title="Escala de valores.">IC1</abbr> / 3p). Codifica una clase Persona. La clase debe tener tres campos con los nombres nombre, apellido de tipo String y edad de tipo entero. Escribe los siguientes métodos:</p>
+<p>Genera un método main donde pruebes todos los métodos. Recuerda que siempre que se puedan pedir datos por teclado, se han de pedir</p>
+<ul>
+<li><strong><abbr title="Actividades de clase.">AC</abbr> 412</strong> (<abbr title="Realiza operaciones de entrada y salida de información, utilizando procedimientos específicos del lenguaje y librerías de clases.">RA5</abbr> / / <abbr title="Escala de valores.">IC1</abbr> / 3p). Codifica una clase Persona. La clase debe tener tres campos con los nombres nombre, apellido de tipo String y edad de tipo entero. Escribe los siguientes métodos:</li>
+</ul>
 <ol>
 <li>
 <p>Getters:</p>
@@ -1852,8 +1886,10 @@ Se usa en lenguajes como Java para simular herencia múltiple.</p>
   En caso de que apellido sea una cadena vacía, devuelva nombre.
   En caso de que nombre sea una cadena vacía, devuelve apellido.</p>
 <p>Para verificar si un String está vacío, usa el método isEmpty de la clase String. Por ejemplo, nombre.isEmpty() devuelve verdadero si el String está vacío o en otras palabras, cuando el String no contiene ningún carácter.</p>
-<p>Recuerda que siempre que se puedan pedir datos por teclado, se han de pedir.
-- <strong><abbr title="Actividades de clase.">AC</abbr> 413</strong> (<abbr title="Realiza operaciones de entrada y salida de información, utilizando procedimientos específicos del lenguaje y librerías de clases.">RA5</abbr> / / <abbr title="Escala de valores.">IC1</abbr> / 3p). Define una clase con el nombre Muro. La clase necesita dos campos (variables de instancia) con nombre ancho y alto de tipo double.</p>
+<p>Recuerda que siempre que se puedan pedir datos por teclado, se han de pedir.</p>
+<ul>
+<li><strong><abbr title="Actividades de clase.">AC</abbr> 413</strong> (<abbr title="Realiza operaciones de entrada y salida de información, utilizando procedimientos específicos del lenguaje y librerías de clases.">RA5</abbr> / / <abbr title="Escala de valores.">IC1</abbr> / 3p). Define una clase con el nombre Muro. La clase necesita dos campos (variables de instancia) con nombre ancho y alto de tipo double.</li>
+</ul>
 <p>La clase debe tener dos constructores. El primer constructor (constructor por defecto sin parámetros). El segundo constructor tiene los parámetros de ancho y alto de tipo double y debe inicializar los campos. En caso de que el ancho sea menor que 0, debe establecer el valor del campo de ancho en 0, en caso de que el parámetro de altura sea menor que 0, debe establezca el valor del campo de altura en 0.</p>
 <p>Escribe los siguientes métodos (métodos de instancia):</p>
 <ul>
@@ -1863,8 +1899,10 @@ Se usa en lenguajes como Java para simular herencia múltiple.</p>
 <li>Método llamado setAlto con un parámetro de tipo double, establece el valor del campo alto. Si el parámetro es menor que 0, establece el valor del campo alto en 0.</li>
 <li>Método llamado getArea sin ningún parámetro, devuelve el área del muro.</li>
 </ul>
-<p>Genera un método main donde pruebes todos los métodos. Recuerda que siempre que se puedan pedir datos por teclado, se han de pedir.
-- <strong><abbr title="Prácticas">PR</abbr> 414</strong> (<abbr title="Realiza operaciones de entrada y salida de información, utilizando procedimientos específicos del lenguaje y librerías de clases.">RA5</abbr> / / <abbr title="Escala de valores.">IC1</abbr> / 5p).La compañía Mundo Alfombra te ha pedido que escribas una aplicación que calcule el precio de las alfombras para habitaciones rectangulares. Para calcular el precio, se multiplica el área del piso (ancho por largo) por el precio por metro cuadrado de alfombra. Por ejemplo, el área de un piso que mide 12 metros de largo y 10 metros de ancho es 120 metros cuadrados, cubrir el piso con una alfombra que cuesta 8€ por metro cuadrado costaría 960€.</p>
+<p>Genera un método main donde pruebes todos los métodos. Recuerda que siempre que se puedan pedir datos por teclado, se han de pedir.</p>
+<ul>
+<li><strong><abbr title="Prácticas">PR</abbr> 414</strong> (<abbr title="Realiza operaciones de entrada y salida de información, utilizando procedimientos específicos del lenguaje y librerías de clases.">RA5</abbr> / / <abbr title="Escala de valores.">IC1</abbr> / 5p).La compañía Mundo Alfombra te ha pedido que escribas una aplicación que calcule el precio de las alfombras para habitaciones rectangulares. Para calcular el precio, se multiplica el área del piso (ancho por largo) por el precio por metro cuadrado de alfombra. Por ejemplo, el área de un piso que mide 12 metros de largo y 10 metros de ancho es 120 metros cuadrados, cubrir el piso con una alfombra que cuesta 8€ por metro cuadrado costaría 960€.</li>
+</ul>
 <p>Vamos a crear las siguientes clases con sus constructores y métodos:</p>
 <ol>
 <li>
@@ -1886,8 +1924,10 @@ Se usa en lenguajes como Java para simular herencia múltiple.</p>
 </ul>
 </li>
 </ol>
-<p>Genera un método main donde pruebes todos los métodos. Recuerda que siempre que se puedan pedir datos por teclado, se han de pedir. Juega con el código y crea situaciones de prueba cuando tenemos ancho y largo con valores negativos. Y cuando nos dan un precio de coste negativo. Muestra las salidas por pantalla.
-- <strong><abbr title="Actividades de profundización.">AP</abbr> 415</strong> (<abbr title="Realiza operaciones de entrada y salida de información, utilizando procedimientos específicos del lenguaje y librerías de clases.">RA5</abbr> / / <abbr title="Escala de valores.">IC1</abbr> / 5p). Un alumno de DAM quiere organizar mejor todo lo que aprende: tiene apuntes en PDF, snippets de código, pequeñas ideas de proyectos, bugs curiosos que le encuentra a sus prácticas y también trucos que le cuentan sus compañeros o que ve en redes. Se agobia porque lo tiene todo desperdigado entre carpetas, repositorios y notas sueltas.</p>
+<p>Genera un método main donde pruebes todos los métodos. Recuerda que siempre que se puedan pedir datos por teclado, se han de pedir. Juega con el código y crea situaciones de prueba cuando tenemos ancho y largo con valores negativos. Y cuando nos dan un precio de coste negativo. Muestra las salidas por pantalla.</p>
+<ul>
+<li><strong><abbr title="Actividades de profundización.">AP</abbr> 415</strong> (<abbr title="Realiza operaciones de entrada y salida de información, utilizando procedimientos específicos del lenguaje y librerías de clases.">RA5</abbr> / / <abbr title="Escala de valores.">IC1</abbr> / 5p). Un alumno de DAM quiere organizar mejor todo lo que aprende: tiene apuntes en PDF, snippets de código, pequeñas ideas de proyectos, bugs curiosos que le encuentra a sus prácticas y también trucos que le cuentan sus compañeros o que ve en redes. Se agobia porque lo tiene todo desperdigado entre carpetas, repositorios y notas sueltas.</li>
+</ul>
 <p>Te piden que pienses el modelo de clases interno de una herramienta personal que le ayude a capturar, refinar y reutilizar ese conocimiento. No vas a modelar pantallas, ni botones, ni bases de datos: solo la “lógica interna” con clases simples pero bien pensadas.</p>
 <p>Debes diseñar como mínimo cinco clases que representen, como mínimo, ideas de este tipo:</p>
 <ul>
