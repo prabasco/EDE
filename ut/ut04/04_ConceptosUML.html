@@ -1799,7 +1799,7 @@ Todos los objetos de la clase poseen los mismos atributos, pero <strong>con valo
 <p>Podría tener los atributos:</p>
 <ul>
 <li><code>codigo</code></li>
-<li><code>ISBN</code></li>
+<li><code>isbn</code></li>
 <li><code>titulo</code></li>
 <li><code>editorial</code></li>
 <li><code>prestado</code> (para indicar si el libro está prestado o no)</li>
@@ -1901,7 +1901,7 @@ Todos los objetos de la clase poseen los mismos atributos, pero <strong>con valo
 <div class="language-text highlight"><pre><span></span><code><span id="__span-0-1"><span class="linenos" data-linenos="1 "></span>modificador nombreAtributo: tipoDato
 </span></code></pre></div>
 <p>Ejemplo:</p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-1-1"><span class="linenos" data-linenos="1 "></span>-int codigo: int
+<div class="language-text highlight"><pre><span></span><code><span id="__span-1-1"><span class="linenos" data-linenos="1 "></span>-codigo: int
 </span></code></pre></div>
 <h3 id="metodos">Métodos<a class="headerlink" href="#metodos" title="Permanent link">¶</a></h3>
 <div class="language-text highlight"><pre><span></span><code><span id="__span-2-1"><span class="linenos" data-linenos="1 "></span>modificador nombreMetodo(parametro: tipoDato, ...) : tipoDevuelto
@@ -1916,22 +1916,22 @@ Todos los objetos de la clase poseen los mismos atributos, pero <strong>con valo
 <div class="tabbed-block">
 <pre class="mermaid"><code>classDiagram
     class Libro {
-        -int codigo
-        -String ISBN
-        -String titulo
-        -String editorial
-        -boolean prestado
-        +prestar() boolean
-        +devolver() boolean
+        -codigo: int
+        -isbn: String
+        -titulo: String
+        -editorial: String
+        -prestado: boolean 
+        +prestar(): boolean
+        +devolver(): boolean
     }</code></pre>
 </div>
 <div class="tabbed-block">
 <pre class="mermaid"><code>classDiagram
     class Cuenta {
-        -String numero
-        -float saldo
-        +ingresarDinero(float importe)
-        +extraerDinero(float importe)
+        -numero: String
+        -saldo: float
+        +ingresarDinero(importe: float)
+        +extraerDinero(importe: float)
     }</code></pre>
 </div>
 </div>
