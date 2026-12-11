@@ -1921,8 +1921,8 @@ Todos los objetos de la clase poseen los mismos atributos, pero <strong>con valo
         -titulo: String
         -editorial: String
         -prestado: boolean 
-        +prestar() : boolean
-        +devolver() : boolean
+        +prestar(): boolean
+        +devolver(): boolean
     }</code></pre>
 </div>
 <div class="tabbed-block">
@@ -1930,7 +1930,7 @@ Todos los objetos de la clase poseen los mismos atributos, pero <strong>con valo
     class Cuenta {
         -numero: String
         -saldo: float
-        +ingresarDinero(importe: float)
+        +ingresarDinero(importe: float) 
         +extraerDinero(importe: float)
     }</code></pre>
 </div>
@@ -1942,7 +1942,7 @@ Todos los objetos de la clase poseen los mismos atributos, pero <strong>con valo
 <p>Se recomienda el uso de la plataforma <a href="https://draw.io">draw.io</a>, aunque es posible hacerlos con otras soluciones.</p>
 </div>
 <ul>
-<li><strong>AC405</strong> (<abbr title="Realiza operaciones de entrada y salida de información, utilizando procedimientos específicos del lenguaje y librerías de clases.">RA5</abbr> / / <abbr title="Escala de valores.">IC1</abbr> / 1p). magina que estás desarrollando un pequeño sistema para gestionar los préstamos de una biblioteca municipal. A partir de una breve descripción del funcionamiento real (los usuarios pueden registrarse, pedir libros prestados, devolverlos y consultar su historial), identifica claramente cuáles serían las clases principales del sistema, los objetos que podrán instanciarse a partir de cada una de esas clases y las características comunes que justifican que cada clase exista.</li>
+<li><strong>AC405</strong> (<abbr title="Realiza operaciones de entrada y salida de información, utilizando procedimientos específicos del lenguaje y librerías de clases.">RA5</abbr> / / <abbr title="Escala de valores.">IC1</abbr> / 1p). Imagina que estás desarrollando un pequeño sistema para gestionar los préstamos de una biblioteca municipal. A partir de una breve descripción del funcionamiento real (los usuarios pueden registrarse, pedir libros prestados, devolverlos y consultar su historial), identifica claramente cuáles serían las clases principales del sistema, los objetos que podrán instanciarse a partir de cada una de esas clases y las características comunes que justifican que cada clase exista.</li>
 </ul>
 <p>A continuación, describe en un texto bien argumentado qué atributos crees que deberían incluirse en cada clase y justifica el tipo de dato elegido para cada uno de ellos.</p>
 <p>Finalmente, explica qué métodos necesitaría cada clase para representar su comportamiento de forma correcta dentro del programa y razona por qué esos métodos deben ser públicos o privados según el caso.</p>
